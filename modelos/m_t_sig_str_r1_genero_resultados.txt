@@ -1,0 +1,52 @@
+ Family: t  ( identity )
+Formula:          sig_str_landed_r1_Diff ~ Gender
+Data: ufc_data_beyong_r1
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+  12438.2   12459.6   -6215.1   12430.2      1564 
+
+
+Dispersion estimate for t family (sigma^2):  107 
+
+Conditional model:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)    6.244      1.114   5.607 2.06e-08 ***
+GenderMale    -2.420      1.155  -2.095   0.0362 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+                2.5 %     97.5 %  Estimate
+(Intercept)  4.061503  8.4267390  6.244121
+GenderMale  -4.683942 -0.1559875 -2.419965
+$uniformity
+$uniformity$details
+catPred: Female
+
+	Asymptotic one-sample Kolmogorov-Smirnov test
+
+data:  dd[x, ]
+D = 0.064643, p-value = 0.7375
+alternative hypothesis: two-sided
+
+---------------------------------------------------------------------- 
+catPred: Male
+
+	Asymptotic one-sample Kolmogorov-Smirnov test
+
+data:  dd[x, ]
+D = 0.016995, p-value = 0.7944
+alternative hypothesis: two-sided
+
+
+$uniformity$p.value
+[1] 0.7374897 0.7943801
+
+$uniformity$p.value.cor
+[1] 1 1
+
+
+$homogeneity
+Levene's Test for Homogeneity of Variance (center = median)
+        Df F value Pr(>F)
+group    1  0.4745  0.491
+      1566               
+
